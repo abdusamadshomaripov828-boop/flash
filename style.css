@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #050a1e; /* To'q ko'k fon */
+    color: white;
+    padding-bottom: 80px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.section-title {
+    color: #ff8c32; /* To'q sariq rang */
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+}
+
+/* Hero Banner */
+.hero-banner {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("./download\ 1.png"); /* Fon rasmi */
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+.play-btn-large {
+    width: 120px;
+    height: 40px;
+    background-color: #ff8c32;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Grid Layout */
+.series-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.small-cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.8);
+    clip-path: polygon(30% 20%, 30% 80%, 80% 50%); /* Uchburchak shakli */
+    margin-bottom: 10px;
+}
+
+.large-card {
+    height: 450px;
+}
+
+.small-card {
+    height: 215px;
+}
+
+/* Footer */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #d35400; /* To'q sariq pastki qism */
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.store-links img {
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.copyright {
+    font-size: 14px;
+}
